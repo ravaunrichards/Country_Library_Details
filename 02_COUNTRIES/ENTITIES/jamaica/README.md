@@ -1,11 +1,16 @@
 # Jamaica
 
-Starter entity record: `iso3166-1:JAM`.
+Jamaica is an independently researched country dossier in the Country Library Details project.
 
-- ISO alpha-2: `JM`
-- ISO alpha-3: `JAM`
-- ISO numeric: `388`
-- Regional label from seed dataset: Americas
-- Research status: **starter record only; not verified or complete**
+- Registry ID: `iso3166-1:JAM`
+- ISO 3166-1: `JM / JAM / 388`
+- Capital: Kingston
+- Region: Caribbean, Americas
+- Administrative divisions: 14 parishes
+- Research status: **partially researched; not complete**
 
-Use the shared template and checklist in `../../COUNTRY_TEMPLATE/`. Research official identity, history, geography, population, communities, languages, religions, food, agriculture, biodiversity, infrastructure, economy, public services, heritage, maps and licensed 2D/3D references. Cite each claim. Do not infer sovereignty or UN membership from ISO inclusion.
+## Contents
+- `country.json` — structured profile and source register
+- `RESEARCH_NOTES.md` — research notes, source context and remaining work
+
+National flag, anthem and pledge have official-source references. Geography, language, food and biodiversity have preliminary references. Other topics remain explicitly marked for further research. See `../../COUNTRY_TEMPLATE/COUNTRY_CONTENT_CHECKLIST.md`.
