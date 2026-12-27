@@ -22,7 +22,7 @@ for item in records:
     used.add(slug)
     folder = OUT / slug
     folder.mkdir(parents=True, exist_ok=True)
-    profile = {
+    # Preserve manually researched records and notes; generation is additive only.\n    if (folder / "country.json").exists():\n        continue\n    profile = {
         "schema_version": "1.0.0",
         "entity_id": item["entity_id"],
         "slug": slug,
