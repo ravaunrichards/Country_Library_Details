@@ -1,0 +1,14 @@
+{
+  "registry_version": "0.1.0",
+  "status": "foundation_only",
+  "baseline_policy": "193 UN Member States plus two UN Observer States, recorded as separate entity types and verified against current UN sources before release.",
+  "entities_loaded": 0,
+  "territories_loaded": 0,
+  "last_verified": null,
+  "source_ids": [],
+  "notes": [
+    "This status file is not itself a country list.",
+    "Do not treat ISO 3166 coverage as equivalent to sovereign-state recognition.",
+    "Populate only after source verification and record classification disputes explicitly."
+  ]
+}
