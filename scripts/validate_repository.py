@@ -20,6 +20,18 @@ if registry:
         if None in vals or len(vals)!=len(set(vals)): errors.append(f"missing or duplicate {key}")
     dossiers=list((ROOT/"02_COUNTRIES/ENTITIES").glob("*/country.json"))
     if len(dossiers)!=len(rows): errors.append(f"expected {len(rows)} dossiers, found {len(dossiers)}")
+    section_names = [
+        "01_PROFILE","02_NATIONAL_IDENTITY","03_HISTORY","04_GEOGRAPHY","05_MAPS_AND_GEOSPATIAL",
+        "06_POPULATION_AND_SOCIETY","07_ETHNICITIES_AND_COMMUNITIES","08_LANGUAGES_AND_SCRIPTS",
+        "09_RELIGIONS_AND_BELIEFS","10_FOOD_AND_CUISINE","11_CLOTHING_ARTS_AND_CULTURE",
+        "12_ANIMALS_AND_BIODIVERSITY","13_PLANTS_TREES_AND_HERBS","14_AGRICULTURE_AND_FOOD_SYSTEMS",
+        "15_HOUSING_AND_ARCHITECTURE","16_TRANSPORT_AND_INFRASTRUCTURE","17_PUBLIC_SERVICES_AND_INSTITUTIONS",
+        "18_ECONOMY_BUSINESSES_AND_WORK","19_LANDMARKS_AND_HERITAGE","20_2D_3D_MEDIA_AND_ASSETS",
+        "21_SOURCES_AND_VALIDATION"
+    ]
+    for dossier in dossiers:
+        missing = [name for name in section_names if not (dossier.parent/name/"README.md").is_file()]
+        if missing: errors.append(f"{dossier.parent.name}: missing section folders: {', '.join(missing)}")
     for path in dossiers:
         item=load(str(path.relative_to(ROOT)))
         if item and item.get("coverage",{}).get("overall_status") not in {"starter_record_only", "partially_researched", "verified", "not_applicable", "needs_review"}:
