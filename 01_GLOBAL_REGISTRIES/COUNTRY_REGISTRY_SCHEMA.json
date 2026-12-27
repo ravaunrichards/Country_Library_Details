@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Country and Political Entity Registry Entry",
+  "type": "object",
+  "required": ["entity_id", "canonical_name", "entity_type", "status", "sources"],
+  "properties": {
+    "entity_id": {"type": "string", "minLength": 2},
+    "canonical_name": {"type": "string", "minLength": 1},
+    "short_name": {"type": ["string", "null"]},
+    "official_name": {"type": ["string", "null"]},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "entity_type": {"enum": ["un_member_state", "un_observer_state", "dependent_territory", "constituent_country", "special_administrative_region", "disputed_or_partially_recognized", "other_geographic_entity"]},
+    "status": {"enum": ["active", "historical", "proposed", "uncertain", "under_review"]},
+    "iso_3166_1_alpha2": {"type": ["string", "null"], "pattern": "^[A-Z]{2}$"},
+    "iso_3166_1_alpha3": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"},
+    "iso_3166_1_numeric": {"type": ["string", "null"], "pattern": "^[0-9]{3}$"},
+    "continents": {"type": "array", "items": {"type": "string"}},
+    "un_m49_region": {"type": ["string", "null"]},
+    "valid_from": {"type": ["string", "null"], "format": "date"},
+    "valid_to": {"type": ["string", "null"], "format": "date"},
+    "classification_note": {"type": ["string", "null"]},
+    "sources": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+  },
+  "additionalProperties": false
+}
