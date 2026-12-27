@@ -1,14 +1,23 @@
 {
   "registry_version": "0.1.0",
-  "status": "foundation_only",
+  "status": "iso_geographic_registry_seeded",
   "baseline_policy": "193 UN Member States plus two UN Observer States, recorded as separate entity types and verified against current UN sources before release.",
   "entities_loaded": 0,
   "territories_loaded": 0,
-  "last_verified": null,
-  "source_ids": [],
+  "last_verified": "2026-12-27",
+  "source_ids": [
+    "src:iso3166-regional-codes-mirror",
+    "https://www.un.org/about-us/member-states",
+    "https://research.un.org/en/unmembers/observers",
+    "https://unstats.un.org/unsd/methodology/m49/"
+  ],
   "notes": [
-    "This status file is not itself a country list.",
-    "Do not treat ISO 3166 coverage as equivalent to sovereign-state recognition.",
-    "Populate only after source verification and record classification disputes explicitly."
-  ]
+    "249 ISO-coded geographic-area entries are seeded; these include territories and other areas, not only sovereign states.",
+    "No political-status classification is asserted by the ISO seed dataset.",
+    "The 193 UN Member States and two UN Observer States are separately documented by the UN; verify and classify before marking any entry as a sovereign state.",
+    "Country dossiers are starter records until their research checklist is completed."
+  ],
+  "geographic_area_records": 249,
+  "politically_classified_records": 0,
+  "country_dossiers_generated": 0
 }
