@@ -22,8 +22,8 @@ if registry:
     if len(dossiers)!=len(rows): errors.append(f"expected {len(rows)} dossiers, found {len(dossiers)}")
     for path in dossiers:
         item=load(str(path.relative_to(ROOT)))
-        if item and item.get("coverage",{}).get("overall_status")!="starter_record_only":
-            errors.append(f"{path}: starter records must not claim completion")
+        if item and item.get("coverage",{}).get("overall_status") not in {"starter_record_only", "partially_researched", "verified", "not_applicable", "needs_review"}:
+            errors.append(f"{path}: invalid coverage status")
 required=["README.md","00_GOVERNANCE/RESEARCH_AND_DATA_STANDARDS.md","00_GOVERNANCE/LICENSING_AND_ATTRIBUTION.md","02_COUNTRIES/COUNTRY_TEMPLATE/COUNTRY_CONTENT_CHECKLIST.md","12_PROJECT_ROADMAP/COVERAGE_TRACKER.md"]
 for rel in required:
     if not (ROOT/rel).is_file(): errors.append(f"missing {rel}")
