@@ -46,3 +46,10 @@ See `00_GOVERNANCE/RESEARCH_AND_DATA_STANDARDS.md`, `02_COUNTRIES/COUNTRY_TEMPLA
 ## License
 
 Repository code, schemas and original documentation should have an explicit license. Third-party datasets and media retain their own licenses; see `00_GOVERNANCE/LICENSING_AND_ATTRIBUTION.md`. Do not imply that the repository license overrides source-provider terms.
+
+
+## Registry and country dossier generation
+
+The repository contains an initial 249-entry ISO-coded geographic-area seed registry. This is broader than a sovereign-country list and intentionally does not infer political status. See `01_GLOBAL_REGISTRIES/REGISTRY_SOURCE_NOTE.md`.
+
+Run `python scripts/generate_country_records.py` to generate individual starter dossiers under `02_COUNTRIES/ENTITIES/`, then run `python scripts/validate_repository.py`. Starter dossiers are not completed research records.
