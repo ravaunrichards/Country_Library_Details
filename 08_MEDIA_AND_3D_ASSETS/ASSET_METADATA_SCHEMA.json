@@ -1,0 +1,20 @@
+{
+  "asset_id": "REPLACE_WITH_STABLE_ID",
+  "title": null,
+  "asset_type": "photo|map|raster|vector|video|audio|3d_model|texture|illustration",
+  "subject_entity_ids": [],
+  "creator_or_provider": null,
+  "source_url": null,
+  "accessed_at": null,
+  "created_or_captured_at": null,
+  "license": {"name": null, "url": null, "attribution": null, "redistribution_allowed": null},
+  "provenance": "original|third_party|scanned|procedural|ai_generated|unknown",
+  "is_documentary_evidence": false,
+  "format": null,
+  "dimensions_or_resolution": null,
+  "coordinate_reference_system": null,
+  "units_or_scale": null,
+  "coverage": null,
+  "restrictions_and_notes": [],
+  "verification_status": "needs_review"
+}
