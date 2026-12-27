@@ -22,7 +22,10 @@ for item in records:
     used.add(slug)
     folder = OUT / slug
     folder.mkdir(parents=True, exist_ok=True)
-    # Preserve manually researched records and notes; generation is additive only.\n    if (folder / "country.json").exists():\n        continue\n    profile = {
+    # Preserve manually researched records and notes; generation is additive only.
+    if (folder / "country.json").exists():
+        continue
+    profile = {
         "schema_version": "1.0.0",
         "entity_id": item["entity_id"],
         "slug": slug,
@@ -48,7 +51,8 @@ for item in records:
         "coverage": {"overall_status": "starter_record_only", "last_reviewed": None, "review_notes": ["Not a completed country dossier. Political classification and all substantive sections require source-backed research."]},
         "record_metadata": {"created": "2026-12-27", "updated": "2026-12-27"}
     }
-    (folder / "country.json").write_text(json.dumps(profile, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (folder / "country.json").write_text(json.dumps(profile, ensure_ascii=False, indent=2) + "
+", encoding="utf-8")
     readme = f"""# {item['canonical_name']}
 
 Starter entity record: `{item['entity_id']}`.
