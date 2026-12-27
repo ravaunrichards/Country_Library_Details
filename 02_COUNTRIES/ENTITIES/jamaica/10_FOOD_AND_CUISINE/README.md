@@ -1,7 +1,15 @@
-# Jamaica — 10 Food And Cuisine
+# Jamaica — Food and Cuisine
 
-**Scope:** National/regional dishes, ingredients, foodways, beverages, food safety, culinary history and local variation.
+**Status:** Partially researched; the list below is illustrative, not exhaustive.
 
-**Status:** not_started.
+The Jamaica Tourist Board identifies **ackee and saltfish** as Jamaica's national dish. Other foods described in its country food guides include jerk, rice and peas, oxtail, curried goat, run down and escoveitch fish. Common accompaniments and ingredients include callaloo, green banana, plantain, dumplings, bammy, thyme, scallion, pimento and Scotch bonnet pepper.
 
-Add only researched, attributable information. Record source URLs, publisher, publication/reference date, access date, license where applicable, confidence and review status. Do not invent missing facts. Distinguish official, historical, regional, contested and community-specific information.
+Sources:
+- Jamaica Tourist Board, [Taste Jamaica: Jamaican Food](https://www.visitjamaica.com/discover-jamaica/cuisine/jamaican-food/)
+- Jamaica Tourist Board, [Food](https://www.visitjamaica.com/best-of-jamaica/food/)
+- National Library of Jamaica, [History Notes: Jamaica's Culture & Heritage](https://nlj.gov.jm/history-notes-jamaica/)
+
+Food heritage reflects multiple historical and cultural influences. Research should distinguish local, regional, household, Rastafari/Ital, festival and contemporary restaurant traditions rather than imply one uniform cuisine.
+
+## Further research
+Document parish and community foodways, ingredients, agricultural origins, food markets, fisheries, crop production, seasonal availability, historical recipes and food safety. Link each dish to a separate sourced record and licensed image where available.
