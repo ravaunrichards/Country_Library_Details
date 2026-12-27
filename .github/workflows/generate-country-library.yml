@@ -1,0 +1,28 @@
+name: Generate and validate country library
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate country and territory starter dossiers
+        run: python scripts/generate_country_records.py
+      - name: Validate registry and dossiers
+        run: python scripts/validate_repository.py
+      - name: Commit generated starter dossiers
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 02_COUNTRIES/ENTITIES
+          git diff --cached --quiet || git commit -m "Generate country and territory starter dossiers"
+          git push
