@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "entity_id": "iso3166-1:MEX",
+  "slug": "mexico",
+  "names": {
+    "official": null,
+    "common": "Mexico",
+    "local": [],
+    "aliases": []
+  },
+  "classification": {
+    "entity_type": "unclassified_iso_3166_area",
+    "political_status": "requires_authoritative_classification",
+    "note": "ISO 3166 inclusion does not establish sovereign-state status or UN membership."
+  },
+  "codes": {
+    "iso_3166_1_alpha2": "MX",
+    "iso_3166_1_alpha3": "MEX",
+    "iso_3166_1_numeric": "484"
+  },
+  "region": {
+    "continent_or_region": "Americas",
+    "sub_region": "Latin America and the Caribbean",
+    "capital": null
+  },
+  "national_identity": {
+    "flag": {
+      "status": "not_started",
+      "source_ids": []
+    },
+    "anthem": {
+      "status": "not_started",
+      "source_ids": []
+    },
+    "pledge": {
+      "status": "not_found",
+      "note": "Only record if an authoritative source confirms one.",
+      "source_ids": []
+    }
+  },
+  "sections": {},
+  "sources": [
+    {
+      "source_id": "src:iso3166-regional-codes-mirror",
+      "url": "https://github.com/lukes/ISO-3166-Countries-with-Regional-Codes",
+      "role": "seed identifiers and regional labels; third-party mirror"
+    }
+  ],
+  "coverage": {
+    "overall_status": "starter_record_only",
+    "last_reviewed": null,
+    "review_notes": [
+      "Not a completed country dossier. Political classification and all substantive sections require source-backed research."
+    ]
+  },
+  "record_metadata": {
+    "created": "2026-12-27",
+    "updated": "2026-12-27"
+  }
+}
