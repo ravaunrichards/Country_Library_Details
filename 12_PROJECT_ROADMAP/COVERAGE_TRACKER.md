@@ -7,22 +7,32 @@
 - [x] Entity classification policy
 - [x] Country record template and checklist
 - [x] Initial source catalog
-- [ ] Automated schema validation workflow
-- [ ] Verified global country/entity registry
-- [ ] Country records researched and populated
-- [ ] Regional/territorial coverage
-- [ ] Geospatial datasets and map metadata
-- [ ] Biodiversity and culture cross-country catalogs
-- [ ] 2D/3D asset catalog and rights review
-- [ ] Space catalog with authoritative identifiers
+- [x] ISO-coded geographic-area seed registry (249 records)
+- [x] Starter dossier generated for every seed registry entry (249 directories)
+- [x] Automated GitHub Actions generation and validation workflow
+- [x] Jamaica partially researched dossier with 11 institutional/official sources
+- [ ] Independently verify sovereign-state and territory classifications against current authoritative sources
+- [ ] Complete country research for all remaining entities
+- [ ] Automated link checking and scheduled freshness review
+- [ ] Country-specific geospatial datasets
+- [ ] Cross-country biodiversity, culture, food and infrastructure catalogs
+- [ ] Licensed 2D/3D asset catalog
+- [ ] Space and astronomy object catalogs
 
-## Country status policy
-A country is not "complete" until its checklist has been reviewed, required claims are sourced, media licenses are checked, and unresolved gaps are reported. A template-only country folder is not a completed country record.
+## Coverage counts
+- ISO-coded geographic-area seed records: 249
+- Generated starter dossiers: 249
+- Politically classified records: 0 (not yet cross-checked and approved)
+- Partially researched country dossiers: 1 (Jamaica)
+- Fully verified and complete country dossiers: 0
+
+## Status policy
+A country is not "complete" until its checklist has been reviewed, required claims are sourced, media licenses are checked, and unresolved gaps are reported. A template-only country folder is not a completed country record. ISO 3166 inclusion is not equivalent to sovereign-state recognition or UN membership.
 
 ## Next implementation stages
-1. Build and validate the canonical political-entity registry with dated classifications.
-2. Create country directories from the validated registry.
-3. Populate country profiles using official and intergovernmental sources.
-4. Add cross-country datasets and spatial references with provenance.
-5. Add asset catalogs and optional 2D/3D files only where licensing permits.
-6. Add automated validation and scheduled freshness checks.
+1. Verify political classification and status against UN membership, observer and M49 sources.
+2. Add current national profiles and official symbols for each country.
+3. Research history, demographics, languages, communities, religions, food and livelihoods.
+4. Add biodiversity, agriculture, geography, built environment, transport and public services.
+5. Add source-backed GIS layers and licensed 2D/3D assets.
+6. Expand space and astronomy records from NASA, ESA, JPL and recognized catalogs.
