@@ -2,8 +2,8 @@
   "registry_version": "0.1.0",
   "status": "iso_geographic_registry_seeded",
   "baseline_policy": "193 UN Member States plus two UN Observer States, recorded as separate entity types and verified against current UN sources before release.",
-  "entities_loaded": 0,
-  "territories_loaded": 0,
+  "entities_loaded": 249,
+  "territories_loaded": "not_classified",
   "last_verified": "2026-12-27",
   "source_ids": [
     "src:iso3166-regional-codes-mirror",
@@ -16,7 +16,8 @@
     "No political-status classification is asserted by the ISO seed dataset.",
     "The 193 UN Member States and two UN Observer States are separately documented by the UN; verify and classify before marking any entry as a sovereign state.",
     "Country dossiers are starter records until their research checklist is completed.",
-    "All 249 starter entity dossiers are generated; only Jamaica currently has a partially researched country profile."
+    "All 249 starter entity dossiers are generated; only Jamaica currently has a partially researched country profile.",
+    "entities_loaded counts ISO-coded geographic areas, not confirmed sovereign countries."
   ],
   "geographic_area_records": 249,
   "politically_classified_records": 0,
