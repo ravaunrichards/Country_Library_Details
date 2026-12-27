@@ -1,0 +1,14 @@
+area,status,notes
+Repository governance,foundation_complete,Policies and documentation created
+Country/entity registry,not_started,Must verify against current UN and ISO sources
+Country folders,not_started,Generate from verified registry
+Country national symbols,not_started,Official source per country required
+History and culture,not_started,Country-specific source-backed research required
+People and demographics,not_started,Use official aggregate statistics and clear definitions
+Nature and biodiversity,not_started,Taxonomy and conservation sources required
+Food and agriculture,not_started,Regional variation and sources required
+Infrastructure and public services,not_started,Use public non-sensitive datasets
+Maps and geospatial data,not_started,Licensing and CRS metadata required
+2D and 3D assets,not_started,Asset-by-asset licensing review required
+Space and astronomy,foundation_complete,Scope and source policy documented; catalog not populated
+Automated validation,not_started,CI workflow and tests required
