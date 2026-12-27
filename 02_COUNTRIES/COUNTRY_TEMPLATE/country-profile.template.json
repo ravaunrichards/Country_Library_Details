@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "entity_id": "REPLACE_WITH_STABLE_ID",
+  "slug": "REPLACE_WITH_COUNTRY_SLUG",
+  "names": {
+    "official": null,
+    "common": null,
+    "local": [],
+    "aliases": []
+  },
+  "classification": {
+    "entity_type": null,
+    "recognition_or_status_note": null,
+    "classification_sources": []
+  },
+  "codes": {
+    "iso_3166_1_alpha2": null,
+    "iso_3166_1_alpha3": null,
+    "iso_3166_1_numeric": null
+  },
+  "region": {
+    "continent": null,
+    "subregions": [],
+    "capital": null,
+    "administrative_divisions": []
+  },
+  "national_identity": {
+    "flag": {"status": "not_started", "source_ids": []},
+    "anthem": {"title": null, "official_status": null, "adoption_date": null, "languages": [], "source_ids": []},
+    "pledge": {"status": "not_found", "note": "Record only if confirmed by an authoritative source.", "source_ids": []},
+    "motto": null,
+    "emblems": [],
+    "national_days": []
+  },
+  "sections": {},
+  "sources": [],
+  "assets": [],
+  "coverage": {
+    "overall_status": "not_started",
+    "last_reviewed": null,
+    "review_notes": []
+  },
+  "record_metadata": {
+    "created": null,
+    "updated": null,
+    "maintainer": null
+  }
+}
