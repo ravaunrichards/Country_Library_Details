@@ -15,9 +15,11 @@
     "249 ISO-coded geographic-area entries are seeded; these include territories and other areas, not only sovereign states.",
     "No political-status classification is asserted by the ISO seed dataset.",
     "The 193 UN Member States and two UN Observer States are separately documented by the UN; verify and classify before marking any entry as a sovereign state.",
-    "Country dossiers are starter records until their research checklist is completed."
+    "Country dossiers are starter records until their research checklist is completed.",
+    "All 249 starter entity dossiers are generated; only Jamaica currently has a partially researched country profile."
   ],
   "geographic_area_records": 249,
   "politically_classified_records": 0,
-  "country_dossiers_generated": 0
+  "country_dossiers_generated": 249,
+  "jamaica_researched_records": 1
 }
