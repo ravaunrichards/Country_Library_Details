@@ -3,15 +3,17 @@
   "entity_id": "iso3166-1:JAM",
   "slug": "jamaica",
   "names": {
-    "official": null,
+    "official": "Jamaica",
     "common": "Jamaica",
-    "local": [],
+    "local": [
+      "Jamaica"
+    ],
     "aliases": []
   },
   "classification": {
-    "entity_type": "unclassified_iso_3166_area",
-    "political_status": "requires_authoritative_classification",
-    "note": "ISO 3166 inclusion does not establish sovereign-state status or UN membership."
+    "entity_type": "UN Member State",
+    "political_status": "UN Member State",
+    "note": "UN membership confirmed by the United Nations member-state directory."
   },
   "codes": {
     "iso_3166_1_alpha2": "JM",
@@ -20,37 +22,240 @@
   },
   "region": {
     "continent_or_region": "Americas",
-    "sub_region": "Latin America and the Caribbean",
-    "capital": null
+    "sub_region": "Caribbean",
+    "capital": "Kingston",
+    "administrative_divisions": [
+      "14 parishes"
+    ]
   },
   "national_identity": {
     "flag": {
-      "status": "not_started",
-      "source_ids": []
+      "status": "verified_official_source",
+      "first_raised": "1962-08-06",
+      "design": "Gold diagonal cross; green upper and lower triangles; black hoist and fly triangles.",
+      "source_ids": [
+        "jam-opm-flag"
+      ]
     },
     "anthem": {
-      "status": "not_started",
-      "source_ids": []
+      "title": "Eternal Father, Bless Our Land",
+      "status": "verified_official_source",
+      "source_ids": [
+        "jam-jis-anthem",
+        "jam-jis-fast-facts"
+      ]
     },
     "pledge": {
-      "status": "not_found",
-      "note": "Only record if an authoritative source confirms one.",
+      "status": "verified_official_source",
+      "title": "National Pledge",
+      "source_ids": [
+        "jam-nlj-symbols",
+        "jam-jis-fast-facts"
+      ]
+    },
+    "national_song": {
+      "title": "I Pledge My Heart",
+      "status": "verified_official_source",
+      "source_ids": [
+        "jam-nlj-symbols",
+        "jam-jis-fast-facts"
+      ]
+    },
+    "motto": "Out of Many, One People",
+    "emblems": [
+      "Coat of Arms",
+      "Doctor Bird (Swallowtail Hummingbird)",
+      "National Flag",
+      "Lignum Vitae (national flower)",
+      "Ackee (national fruit)",
+      "Blue Mahoe (national tree)"
+    ],
+    "national_days": [
+      {
+        "name": "Independence Day",
+        "date": "August 6",
+        "source_ids": [
+          "jam-un-basic-facts"
+        ]
+      }
+    ]
+  },
+  "sections": {
+    "geography": {
+      "status": "partially_verified",
+      "summary": "Caribbean island in the Greater Antilles; Kingston is the capital; the country has 14 parishes. Add detailed sourced GIS layers for terrain, rivers, coasts and settlements.",
+      "source_ids": [
+        "jam-un-basic-facts",
+        "jam-country-programme"
+      ]
+    },
+    "history": {
+      "status": "research_required",
+      "summary": "Research Indigenous Taíno/Arawak presence, Spanish and British colonial periods, slavery and emancipation, Maroon communities, independence in 1962 and post-independence history.",
+      "source_ids": [
+        "jam-loc-guide",
+        "jam-nlj-history"
+      ]
+    },
+    "population_and_society": {
+      "status": "research_required",
+      "summary": "Use STATIN census and survey publications for current population, age structure, households and labor statistics. Attach each figure to its reference year.",
+      "source_ids": [
+        "jam-loc-guide"
+      ]
+    },
+    "languages": {
+      "status": "partially_verified",
+      "summary": "English is the official language; Jamaican Creole (commonly called Patois) is widely spoken.",
+      "source_ids": [
+        "jam-un-basic-facts",
+        "jam-loc-guide"
+      ]
+    },
+    "food": {
+      "status": "partially_verified",
+      "national_dish": "Ackee and saltfish",
+      "examples": [
+        "Jerk",
+        "Rice and peas",
+        "Oxtail",
+        "Curried goat",
+        "Run down",
+        "Escoveitch fish",
+        "Callaloo",
+        "Bammy",
+        "Festival",
+        "Blue Mountain coffee"
+      ],
+      "source_ids": [
+        "jam-visitjamaica-cuisine",
+        "jam-visitjamaica-food",
+        "jam-nlj-history"
+      ]
+    },
+    "biodiversity": {
+      "status": "partially_verified",
+      "summary": "NEPA reports approximately 784 endemic plant species. Treat this as a source-reported figure and verify the reference date before reuse.",
+      "source_ids": [
+        "jam-nepa-biodiversity"
+      ]
+    },
+    "culture": {
+      "status": "research_required",
+      "summary": "Research Indigenous, African, European, Indian, Chinese and other historical and contemporary cultural influences with regional and community-specific sources.",
+      "source_ids": [
+        "jam-visitjamaica-cuisine",
+        "jam-nlj-history"
+      ]
+    },
+    "infrastructure": {
+      "status": "research_required",
+      "summary": "Populate roads, airports, ports, public transport, utilities, schools, hospitals, police and emergency facilities from official public datasets. Exclude sensitive security details.",
+      "source_ids": []
+    },
+    "economy_and_employment": {
+      "status": "research_required",
+      "summary": "Use STATIN, Bank of Jamaica, ministries and ILO sources for tourism, agriculture, mining, manufacturing, services, labor force, unemployment and self-employment.",
+      "source_ids": []
+    },
+    "maps_and_geospatial": {
+      "status": "research_required",
+      "summary": "Add properly licensed parish boundaries, roads, hydrography, elevation, land cover, bathymetry and protected areas with CRS and source dates.",
+      "source_ids": []
+    },
+    "media_and_3d": {
+      "status": "research_required",
+      "summary": "Add only licensed or permissioned flag artwork, documentary images, satellite layers, terrain models and 3D assets with provenance.",
       "source_ids": []
     }
   },
-  "sections": {},
   "sources": [
     {
-      "source_id": "src:iso3166-regional-codes-mirror",
-      "url": "https://github.com/lukes/ISO-3166-Countries-with-Regional-Codes",
-      "role": "seed identifiers and regional labels; third-party mirror"
+      "source_id": "jam-opm-flag",
+      "publisher": "Office of the Prime Minister of Jamaica",
+      "title": "National Flag",
+      "url": "https://opm.gov.jm/symbols/national-flag/",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-jis-anthem",
+      "publisher": "Jamaica Information Service",
+      "title": "Anthem & Pledge",
+      "url": "https://jis.gov.jm/information/anthem-pledge/",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-jis-fast-facts",
+      "publisher": "Jamaica National Heritage Trust",
+      "title": "Fast Facts: National Anthem, Pledge and Song",
+      "url": "https://www.jnht.gov.jm/fast_facts_national_athem_pledge_song.php",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-nlj-symbols",
+      "publisher": "National Library of Jamaica",
+      "title": "Jamaican National Symbols",
+      "url": "https://nlj.gov.jm/jamaican-national-symbols/",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-un-basic-facts",
+      "publisher": "Permanent Mission of Jamaica to the United Nations",
+      "title": "Basic Facts",
+      "url": "https://www.un.int/jamaica/jamaica/basic-facts",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-loc-guide",
+      "publisher": "Library of Congress",
+      "title": "Jamaica Country Guide: Introduction",
+      "url": "https://guides.loc.gov/jamaica-country-guide/introduction",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-visitjamaica-cuisine",
+      "publisher": "Jamaica Tourist Board",
+      "title": "Taste Jamaica: Jamaican Food",
+      "url": "https://www.visitjamaica.com/discover-jamaica/cuisine/jamaican-food/",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-visitjamaica-food",
+      "publisher": "Jamaica Tourist Board",
+      "title": "Food",
+      "url": "https://www.visitjamaica.com/best-of-jamaica/food/",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-nlj-history",
+      "publisher": "National Library of Jamaica",
+      "title": "History Notes: Jamaica's Culture & Heritage",
+      "url": "https://nlj.gov.jm/history-notes-jamaica/",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-nepa-biodiversity",
+      "publisher": "National Environment and Planning Agency",
+      "title": "Environmental Conservation",
+      "url": "https://nepa.gov.jm/environmental-conservation",
+      "accessed_at": "2026-12-27"
+    },
+    {
+      "source_id": "jam-country-programme",
+      "publisher": "Government of Jamaica",
+      "title": "Jamaica Country Programme",
+      "url": "https://megjc.gov.jm/wp-content/uploads/2022/08/Jamaica-GCF-Country-Programme-Version-1.4.pdf",
+      "accessed_at": "2026-12-27"
     }
   ],
   "coverage": {
-    "overall_status": "starter_record_only",
-    "last_reviewed": null,
+    "overall_status": "partially_researched",
+    "last_reviewed": "2026-12-27",
     "review_notes": [
-      "Not a completed country dossier. Political classification and all substantive sections require source-backed research."
+      "Flag, anthem, pledge and national symbols have official-source references.",
+      "Geography, language, food and biodiversity have preliminary sources.",
+      "Detailed history, demographic data, infrastructure, economy, species catalogs, GIS and media remain outstanding.",
+      "No 2D/3D media is included until license and provenance are checked."
     ]
   },
   "record_metadata": {
